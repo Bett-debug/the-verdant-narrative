@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Noto Serif", serif;
+  
+  --color-primary: #163526;
+  --color-on-primary: #ffffff;
+  --color-primary-container: #2d4c3b;
+  --color-on-primary-container: #99bca6;
+  
+  --color-secondary: #586330;
+  --color-on-secondary: #ffffff;
+  --color-secondary-container: #d8e6a6;
+  --color-on-secondary-container: #5c6834;
+  
+  --color-tertiary: #2b3306;
+  --color-on-tertiary: #ffffff;
+  --color-tertiary-container: #414a1a;
+  --color-on-tertiary-container: #afb97e;
+  
+  --color-background: #f9faf5;
+  --color-on-background: #1a1c19;
+  
+  --color-surface: #f9faf5;
+  --color-on-surface: #1a1c19;
+  --color-surface-variant: #e2e3de;
+  --color-on-surface-variant: #424843;
+  
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #f3f4ef;
+  --color-surface-container: #edeee9;
+  --color-surface-container-high: #e7e9e4;
+  --color-surface-container-highest: #e2e3de;
+  
+  --color-outline: #727973;
+  --color-outline-variant: #c2c8c1;
+  
+  --color-secondary-fixed: #dbe9a9;
+  --color-on-secondary-fixed-variant: #404b1b;
+}
+
+@layer base {
+  body {
+    @apply bg-background text-on-surface font-serif;
+  }
+}
+
+.glass-panel {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(12px);
+}
+
+.masonry-grid {
+  column-count: 1;
+  column-gap: 2rem;
+}
+
+@media (min-width: 768px) {
+  .masonry-grid {
+    column-count: 2;
+  }
+}
+
+@media (min-width: 1024px) {
+  .masonry-grid {
+    column-count: 3;
+  }
+}
+
+.masonry-item {
+  break-inside: avoid;
+  margin-bottom: 2rem;
+}
